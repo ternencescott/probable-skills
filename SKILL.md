@@ -1,6 +1,6 @@
 ---
 name: probable-skill
-description: 0xProbable Markets CLOB trading skills using @prob/clob SDK. Supports market search, orderbook, price queries, limit/market orders, position management, and Gnosis Safe withdrawals on BSC mainnet.
+description: 0xProbable prediction market trading skills on BSC mainnet. Trade outcome shares (YES/NO) on real-world events via CLOB order book using @prob/clob SDK. Supports event search, orderbook queries, limit/market orders, position tracking with PnL, and Gnosis Safe proxy wallet withdrawals.
 metadata:
   version: 1.0.0
   author: 0xProbable
